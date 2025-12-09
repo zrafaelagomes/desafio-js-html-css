@@ -1,0 +1,90 @@
+body {
+    font-family: 'Roboto',sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("../image/fundo.jpg");
+    background-size:auto;
+    background-position: center;
+    background: linear-gradient(135deg, #f06da6 0%, #9c27b0 45%, #48a6b5 100%);
+}
+
+.container {
+    display: flex;
+    width: 1000px;
+    max-width: calc(100% - 40px);
+    border-radius: 16px;
+    padding: 28px;
+    gap: 28px;
+    align-items: flex-start;
+}
+
+.titulo {
+    color: #fff;
+    width: 100%;
+    padding: 180px 0 80px 20px;
+}
+
+.titulo h1 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.titulo p {
+  font-size: 15px;
+  max-width: 300px;
+}
+
+.card {
+    width: 100%;
+    background: #fff;
+    padding: 30px;
+    align-self: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-bottom: 12px;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 14px 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.botao {
+    width: 100%;
+    padding: 12px;
+    background-color: #32d07b;
+    border: none;
+    font-size: 18px;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.erro {
+    border-color: red;
+}
+
+.msg-erro {
+    color: red;
+    font-size: 12px;
+    margin-top: -4px;
+    margin-bottom: -16px;
+}

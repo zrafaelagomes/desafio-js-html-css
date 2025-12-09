@@ -1,0 +1,17 @@
+@media (max-width: 760px) {
+  .container {
+    flex-direction: column;
+    width: calc(100% - 24px);
+    padding: 18px;
+  }
+
+  .titulo,
+  .card {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .hero h1 {
+    font-size: 18px;
+  }
+}
