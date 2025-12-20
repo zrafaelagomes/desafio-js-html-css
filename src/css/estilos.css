@@ -65,6 +65,7 @@ body {
     border-radius: 6px;
     font-size: 16px;
     font-weight: bold;
+    resize: none;
 }
 
 .botao {
